@@ -1,0 +1,22 @@
+.btn {
+  border: none;
+  padding: .5rem 1rem;
+  font-size: .8rem;
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: .313rem;
+}
+
+.btn-primary {
+  background-color: var(--dark-pink);
+  color: var(--white);
+  min-height: 2.25rem;
+}
+
+.btn-primary:hover {
+  background-color: var(--dark-pink);
+}
+
+.btn-primary:active {
+  background-color: var(--dark-pink);
+}

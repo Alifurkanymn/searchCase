@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>
+    Suwen : İç Giyim, Ev Giyim ve Plaj Giyim
+  </title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/favicon/favicon.ico" type="image/x-icon">
+
+  <!-- PNG Favicons -->
+  <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon/favicon-512x512.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon/favicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+
+  <!-- Apple -->
+  <link rel="apple-touch-icon" href="/assets/favicon/apple-touch-icon.png">
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+
+  <!-- Style -->
+  <link rel="stylesheet" href="style/style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="header">
+        <div class="header-left">
+          <img class="logo" src="/assets/images/suwen.png" alt="Logo">
+        </div>
+
+        <nav class="main-menu">
+          <ul>
+            <li><a href="#">Sütyen</a></li>
+            <li><a href="#">İç Giyim</a></li>
+            <li><a href="#">Ev Giyim</a></li>
+            <li><a href="#">Hamile / Lohusa</a></li>
+            <li><a href="#">Plaj</a></li>
+            <li><a href="#">Çorap</a></li>
+            <li><a href="#">Erkek</a></li>
+            <li><a href="#">Büyük Beden</a></li>
+            <li><a href="#">Outlet</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-right">
+          <button>
+            <img class="search-input" src="/assets/icons/search.svg" alt="Search" />
+          </button>
+          <button>
+            <img src="/assets/icons/like.svg" alt="Favorite" />
+          </button>
+          <button>
+            <img src="/assets/icons/user.svg" alt="User" />
+          </button>
+          <button>
+            <img src="/assets/icons/basket.svg" alt="Basket" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+  <!-- Banner -->
+  <section class="banner">
+    <a href="#" class="banner-link">
+      <img src="/assets/images/banner.webp" alt="Yeni Sezon Banner" class="banner-image" />
+      <h2 class="banner-title">Yeni Sezon Ürünleri</h2>
+    </a>
+  </section>
+
+
+  <!-- Search Popup -->
+  <div class="search-overlay" id="searchOverlay">
+    <div class="search-popup">
+
+      <div class="search-top">
+        <img class="logo" src="/assets/images/suwen.png" alt="Logo">
+        <img id="closeSearch" class="close" src="/assets/icons/close.png" alt="Close">
+      </div>
+
+      <div class="search-mid">
+        <img class="search-icon" src="/assets/icons/search.svg" alt="Search" />
+        <input class="popupSearch" type="text" id="popupSearch" placeholder="Kategori, ürün veya model ara" />
+        <button id="clear" class="btn btn-primary">Temizle</button>
+      </div>
+
+      <div class="search-content">
+
+        <!-- Search Content Left -->
+        <div class="search-left">
+          <div class="wrapper">
+            <h4 class="highlights-title">Öne Çıkanlar</h4>
+            <div class="highlights">
+              <a href="#" class="product-card">
+                <img src="/assets/images/kirmizi-koalina.jpg" alt="Kırmızı Koalina Gömlek Yaka Pijama Takımı" />
+                <div class="detail">
+                  <h5>Kırmızı Koalina Gömlek Yaka Pijama Takımı</h5>
+                  <div class="info">
+                    <span class="discount">25%</span>
+                    <div class="info-price">
+                      <span class="old-price">750₺</span>
+                      <span class="new-price">499₺</span>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#" class="product-card">
+                <img src="/assets/images/lacivert-ekose.jpg" alt="Lacivert Ekose Teddy Bear Pijama Takımı" />
+                <div class="detail">
+                  <h5>Lacivert Ekose Teddy Bear Pijama Takımı</h5>
+                  <div class="info">
+                    <span class="discount">35%</span>
+                    <div class="info-price">
+                      <span class="old-price">1250₺</span>
+                      <span class="new-price">899₺</span>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#" class="product-card">
+                <img src="/assets/images/zumrut-melanj.jpg" alt="Zümrüt Melanj Festivity Gömlek Yaka Pijama Takımı" />
+                <div class="detail">
+                  <h5>Zümrüt Melanj Festivity Gömlek Yaka Pijama Takımı</h5>
+                  <div class="info">
+                    <span class="discount">45%</span>
+                    <div class="info-price">
+                      <span class="old-price">1100₺</span>
+                      <span class="new-price">699₺</span>
+                    </div>
+                  </div>
+                </div>
+              </a>
+
+              <a href="#" class="product-card">
+                <img src="/assets/images/kirmizi-yeni-yil-slip-kulot.jpg" alt="Kırmızı Yeni Yıl Slip Külot" />
+                <div class="detail">
+                  <h5>Kırmızı Yeni Yıl Slip Külot</h5>
+                  <div class="info">
+                    <span class="discount">45%</span>
+                    <div class="info-price">
+                      <span class="old-price">1125₺</span>
+                      <span class="new-price">799₺</span>
+                    </div>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div>
+            <h4>Popüler Aramalar</h4>
+            <ul>
+              <li><a href="#">Bikini</a></li>
+              <li><a href="#">Sütyen</a></li>
+              <li><a href="#">Pijama</a></li>
+              <li><a href="#">Mayo</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Kategoriler</h4>
+            <ul>
+              <li><a href="#">İç Giyim</a></li>
+              <li><a href="#">Plaj Giyim</a></li>
+              <li><a href="#">Ev Giyim</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Search Content Left -->
+        <div class="search-right-wrapper">
+          <h4>Popüler Aramalar</h4>
+          <div class="search-right" id="productList"></div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script/script.js"></script>
+</body>
+
+</html>
